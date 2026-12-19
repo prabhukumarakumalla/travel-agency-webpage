@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>p travel agency</title>
+    <style>
+        *{
+            padding: 0%;
+            margin:0%;
+            box-sizing: border-box;
+        }
+
+        .outerdiv{
+            width: 100%;
+            height:100%;
+            display:flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: flex-start;
+
+        }
+
+        .maindiv1{
+            width: 100vw;
+            height: 100%;
+            background-color:#0A2E6E;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        .maindiv1-left{
+            color: white;
+            width: 30%;
+            height:100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        .maindiv1-right{
+            width: 20%;
+            height:100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            justify-content: center;
+        }
+
+        .maindiv1-right-c1{
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: flex-start;
+        }
+
+        .maindiv1-right-c2{
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-start;
+            align-items: flex-start;
+        } 
+        
+        #p1{
+            color: gold;
+        }
+/* div 2 */
+
+        .maindiv2{
+            width: 80%;
+            height: 100%;
+            background-color:#FFFFFF;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: flex-start;
+
+        }
+
+        .maindiv2-container{
+            width: 70%;
+            height: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+
+/* maindiv3 */
+        .maindiv3{
+            width: 100vw;
+            height: 100vh; 
+            background-image: url(./images/i1.jpg);     
+            background-size: cover;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+             
+        }
+
+        .maindiv3-container1{
+            font-size: 35px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .maindiv3-container2{
+            width: 50%;
+            height: 10%;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        .maindiv3-container2-select1{
+            width: 80%;
+            height: 100%;
+            border-top-left-radius: 25px;
+            border-bottom-left-radius: 25px ;
+        }
+
+        .maindiv3-container2-select2{
+            width: 80%;
+            height: 100%;
+        }
+
+        .maindiv3-container2-select3{
+            width: 80%;
+            height: 100%;
+        }
+
+        .maindiv3-container2-select4{
+            color: white;
+            font-weight: 800;
+            background-color: goldenrod;
+            font-size: 20px;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            width: 80%;
+            height: 100%;
+            border-top-right-radius: 25px;
+            border-bottom-right-radius: 25px;
+        }
+
+/* maindiv 4*/
+
+        .maindiv4{
+            width: 100vw;
+            height: 100vh;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-items: center;
+            align-items: center;
+            position: relative;
+        }
+
+
+        .maindiv4-col1-r1{
+            color: rgb(1, 1, 51);
+            position: absolute;
+            top: 10%;
+            left:42%
+        }
+
+        .maindiv4-col1-r2{
+            color: rgb(1, 1, 51);
+            position: absolute;
+            top: 18%;
+            left:37%
+        }
+
+        .maindiv4-col2{
+            width: 60%;
+            height: 65%;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: repeat(2,1fr);
+            grid-column-gap: 10px;
+            grid-row-gap: 10px;
+            position: absolute;
+            top: 30%;
+        }
+
+
+/* I1 */
+        .maindiv4-col2-i1-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/cindia.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i1-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .maindiv4-col2-i2-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/citally.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i2-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .maindiv4-col2-i3-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/cjapan.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i3-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+        .maindiv4-col2-i4-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/cspain.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i4-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+            .maindiv4-col2-i5-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/cturkey.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i5-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+            .maindiv4-col2-i6-r1{
+            width: 100%;
+            height: 85%;
+            background-image: url(./images/cuk.jpg);
+            background-size:cover;
+            background-repeat: no-repeat;
+        }
+
+        .maindiv4-col2-i6-r2{
+            background-color: rgb(236, 222, 222);
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+
+        }
+
+/* maindiv5 */
+
+        .maindiv5{
+            width: 100vw;
+            height: 100vh;
+            color: white;
+            background-image: url(./images/i2.jpg);
+            background-size: cover;
+            background-position:top;
+            background-repeat: no-repeat;
+            display:flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            position: relative;
+        }
+
+        .maindiv5-h1{
+            position: absolute;
+            top:15%;
+            font-size: 40px;
+        }
+        .maindiv5-p1{
+            position: absolute;
+            top:24%;
+            font-size: 20px;
+            color: aliceblue;
+        }
+
+        .footer{
+            width: 80%;
+            height: 70%;
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+            grid-template-rows: 1fr;
+            position: absolute;
+            bottom: 0%;
+            background-color: rgba(146, 111, 111, 0.229);
+            border-radius: 50px;
+
+        }
+/* R1 */
+        .footer-r1{
+            position: relative;
+        }
+
+        .footer-r1-i1{
+            border-radius: 50%;
+            width: 20%;
+            position: absolute;
+            top:10%;
+            left:40%;
+        }
+
+        .footer-r1-h1-1{
+            position: absolute;
+            top:30%;
+            font-size: 30px;
+        }
+
+        .footer-r1-h1-2{
+            position: absolute;
+            top:39%;
+            left:24%;
+            font-size: 30px;
+        }
+
+        .footer-r1-h1-3{
+            position: absolute;
+            top:55%;
+            left:5%;
+            text-align:center;
+            font-weight: 600;
+
+        }
+/* R2 */
+
+        .footer-r2{
+            position: relative;
+        }
+
+        .footer-r2-i1{
+            border-radius: 50%;
+            width: 20%;
+            position: absolute;
+            top:10%;
+            left:40%;
+        }
+
+        .footer-r2-h1-1{
+            position: absolute;
+            top:30%;
+            left: 8%;
+            font-size: 30px;
+        }
+
+        .footer-r2-h1-2{
+            position: absolute;
+            top:39%;
+            left:18%;
+            font-size: 30px;
+        }
+
+        .footer-r2-h1-3{
+            position: absolute;
+            top:55%;
+            left:5%;
+            text-align:center;
+            font-weight: 600;
+
+        }
+/* R3 */
+
+        .footer-r3{
+            position: relative;
+        }
+
+        .footer-r3-i1{
+            border-radius: 50%;
+            width: 20%;
+            position: absolute;
+            top:10%;
+            left:40%;
+        }
+
+        .footer-r3-h1-1{
+            position: absolute;
+            top:30%;
+            left:7%;
+            font-size: 30px;
+        }
+
+        .footer-r3-h1-2{
+            position: absolute;
+            top:39%;
+            left:30%;
+            font-size: 30px;
+        }
+
+        .footer-r3-h1-3{
+            position: absolute;
+            top:55%;
+            left:5%;
+            text-align:center;
+            font-weight: 600;
+
+        }
+
+        .credits{
+            text-shadow: lightblue;
+            color: rgba(0, 0, 0, 0.747);
+            font-size: 20px;
+            width: 40%;
+            height: 5%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            bottom:0%;
+            right: 30%;
+            background-color: rgba(245, 245, 220, 0.157);
+        }
+
+        
+
+    
+    </style>
+</head>
+<body>
+    <div class="outerdiv">
+<!-- maindiv 1 -->
+        <div class="maindiv1">
+            <div class="maindiv1-left">
+                <i><p>prabhu's-</p></i>
+                <h1>TRAVEL AGENCY</h1>
+            </div>
+            <div class="maindiv1-right">
+                <div class="maindiv1-right-c1">
+                    <label> find us!-</label>
+                    <input type="text" placeholder="search">
+                </div>
+                <div class="maindiv1-right-c2">call us toll free!-<p id="p1">100-1225-1558</p> </div>
+
+            </div>
+        </div>
+<!-- maindiv 2 -->
+        <div class="maindiv2">
+            <div class="maindiv2-container">
+                <div class="maindiv2-container-box1">Home</div>
+                <div class="maindiv2-container-box2">Tour</div>
+                <div class="maindiv2-container-box3">About Us</div>
+                <div class="maindiv2-container-box4">Events</div>
+                <div class="maindiv2-container-box5">Rewards</div>
+                <div class="maindiv2-container-box6">Travel Blog</div>
+                <div class="maindiv2-container-box7">Discover</div>
+                <div class="maindiv2-container-box8">Contact US</div>
+            </div>
+        </div>
+
+<!-- maindiv3 -->
+        <div class="maindiv3">
+            <div class="maindiv3-container1">
+                <h3>LET US TAKE YOU TO YOUR </h3>
+                <h1>DREAM DESTINATION</h1>
+            </div>
+
+            <div class="maindiv3-container2" >
+                <select class="maindiv3-container2-select1">
+                    <option disabled selected>select continent</option>
+                    <option value="asia">ASIA</option>
+                    <option value="africa">AFRICA</option>
+                    <option value="north america">NORTH AMERICA</option>
+                    <option value="europe">EUROPE</option>
+                </select>
+                <select class="maindiv3-container2-select2">
+                    <option disabled selected>ALL COUNTRIES</option>                    <option value="INDIA">INDIA</option>
+                    <option value="UK">UK</option>
+                    <option value="AMERICA">AMERICA</option>
+                    <option value="JAPAN">JAPAN</option>
+                    <option value="">TURKEY</option>
+                </select>
+                <select class="maindiv3-container2-select3">
+                    <option disabled selected value="">YOUR BUDGET</option>
+                    <option value="">ABOVE 5L</option>
+                    <option value="">ABOVE 3L</option>
+                    <option value="">ABOVE 2L</option>
+                    <option value="">BELOW 1L</option>
+                </select>
+                <div class="maindiv3-container2-select4">find your tours</div>
+            </div>
+        </div>
+
+
+<!-- maindiv4-->
+        <div class="maindiv4">
+            <div class="maindiv4-col1">
+                <h1 class="maindiv4-col1-r1">BEST OFFERS</h1>
+                <h4 class="maindiv4-col1-r2">CHECK OUT FOR OUR TOP-RATED TOURS </h4>
+            </div>
+
+            <div class="maindiv4-col2">
+                <div class="maindiv4-col2-i2">
+                    <div class="maindiv4-col2-i1-r1"></div>
+                    <div class="maindiv4-col2-i1-r2">
+                        <p>INDIA</p>
+                        <p>$5000</p>
+                    </div>
+                </div>
+
+                <div class="maindiv4-col2-i2">
+                    <div class="maindiv4-col2-i2-r1"></div>
+                    <div class="maindiv4-col2-i2-r2">
+                        <p>ITALLY</p>
+                        <p>$6000</p>
+                    </div>
+                </div>
+
+                <div class="maindiv4-col2-i3">
+                    <div class="maindiv4-col2-i3-r1"></div>
+                    <div class="maindiv4-col2-i3-r2">
+                        <p>JAPAN</p>
+                        <p>$5000</p>
+                    </div>
+                </div>
+
+                <div class="maindiv4-col2-i4">
+                    <div class="maindiv4-col2-i4-r1"></div>
+                    <div class="maindiv4-col2-i4-r2">
+                        <p>SPAIN</p>
+                        <p>$3000</p>
+                    </div>
+                </div>
+
+                <div class="maindiv4-col2-i5">
+                    <div class="maindiv4-col2-i5-r1"></div>
+                    <div class="maindiv4-col2-i5-r2">
+                        <p>TURKEY</p>
+                        <p>$5000</p>
+                    </div>
+                </div>
+
+                <div class="maindiv4-col2-i6">
+                    <div class="maindiv4-col2-i6-r1"></div>
+                    <div class="maindiv4-col2-i6-r2">
+                        <p>UNITED KINGDOM</p>
+                        <p>$5000</p>
+                    </div>
+                </div>
+
+            </div>
+        </div> 
+
+<!-- maindiv5 -->
+
+        <div class="maindiv5">
+            <h1 class="maindiv5-h1">WHY CHOOSE US? </h1>
+            <P class="maindiv5-p1">A BRAND NAME YOU CAN <i><b style="color: goldenrod;">TRUST</b></i> AND <i><b style="color: goldenrod;">RELY</b></i> ON </P>
+
+            <div class="footer">
+                <div class="footer-r1">
+                    <img class="footer-r1-i1" src="./images/suitecase.png" alt="img">
+                    <h1 class="footer-r1-h1-1">AFFORDABLE PRICES</h1>
+                    <H1 class="footer-r1-h1-2">GUARENTEE</H1>
+                    <p class="footer-r1-h1-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod unde earum officia? Aut, architecto ab rem libero tempora minima quis, dolores quos, maxime facere numquam nesciunt officia alias et. In corrupti non quo eos nisi dolores mollitia et suscipit aperiam. Explicabo laudantium quam tenetur, ad aut ut quis esse autem?</p>
+                </div>
+
+                <div class="footer-r2">
+                    <img class="footer-r2-i1" src="./images/globe.png" alt="img">
+                    <h1 class="footer-r2-h1-1">WIDE VARIETY OF</h1>
+                    <H1 class="footer-r2-h1-2">DESTINATIONS</H1>
+                    <p class="footer-r2-h1-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod unde earum officia? Aut, architecto ab rem libero tempora minima quis, dolores quos, maxime facere numquam nesciunt officia alias et. In corrupti non quo eos nisi dolores mollitia et suscipit aperiam. Explicabo laudantium quam tenetur, ad aut ut quis esse autem?</p>
+                </div>
+
+                <div class="footer-r3">
+                    <img class="footer-r3-i1" src="./images/like.png" alt="img">
+                    <h1 class="footer-r3-h1-1">HIGHLY QUALIFIED </h1>
+                    <H1 class="footer-r3-h1-2">SERVICES</H1>
+                    <p class="footer-r3-h1-3">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quod unde earum officia? Aut, architecto ab rem libero tempora minima quis, dolores quos, maxime facere numquam nesciunt officia alias et. In corrupti non quo eos nisi dolores mollitia et suscipit aperiam. Explicabo laudantium quam tenetur, ad aut ut quis esse autem?</p>
+                </div>
+            </div>
+
+            <div class="credits">
+                    <h3>CODER:AKUMALLA PRABHU KUMAR</h3>
+                    <a  href="https://www.linkedin.com/in/akumalla-prabhu-kumar/" target="_blank">linkedin</a>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
